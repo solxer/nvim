@@ -1,4 +1,4 @@
-# 🌙 My Neovim Config
+#  My Neovim Config
 
 A modern **Neovim setup** built with [lazy.nvim](https://github.com/folke/lazy.nvim), designed to be **lightweight, fast, and feature-rich**.  
 
@@ -6,13 +6,14 @@ It includes **LSP, snippets, fuzzy finding, syntax highlighting, and a polished 
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Plugin Management** via [lazy.nvim](https://github.com/folke/lazy.nvim)
 - **Catppuccin Mocha** colorscheme with transparent background
 - **Neo-tree** for file & buffer navigation
 - **Telescope** for fuzzy finding files, grep, and buffers
 - **Treesitter** for modern syntax highlighting
+- **ESP32** for ESP-IDF support
 - **LSP setup** with [mason.nvim](https://github.com/williamboman/mason.nvim)  
   - Lua, Python, Java, C/C++ pre-configured
 - **nvim-cmp** for autocompletion (LSP + buffer + path + snippets)
@@ -24,7 +25,7 @@ It includes **LSP, snippets, fuzzy finding, syntax highlighting, and a polished 
 
 ---
 
-## 📦 Installation
+##  Installation
 
 1. **Clone this repo** into your Neovim config directory:
 
@@ -38,11 +39,11 @@ It includes **LSP, snippets, fuzzy finding, syntax highlighting, and a polished 
    nvim
    ```
 
-3. Done ✅
+3. Done 
 
 ---
 
-## ⚙️ Options
+##  Options
 
 Configured in `lua/core/options.lua`:
 
@@ -54,21 +55,21 @@ Configured in `lua/core/options.lua`:
 
 ---
 
-## ⌨️ Keymaps
+##  Keymaps
 
 Configured in `lua/core/keymaps.lua`:
 
-### 🗂️ Neo-tree
+###  Neo-tree
 - `<C-n>` → Toggle file explorer (left)
 - `<leader>bf` → Open buffer list (floating)
 
-### 🔍 Telescope
+###  Telescope
 - `<leader>ff` → Find files
 - `<leader>fg` → Live grep
 - `<leader>fb` → Open buffers
 - `<leader>fh` → Help tags
 
-### ⚡ LSP (via `lua/plugins/lsp.lua`)
+###  LSP (via `lua/plugins/lsp.lua`)
 - `gd` → Go to definition
 - `K` → Hover docs
 - `gi` → Go to implementation
@@ -78,14 +79,14 @@ Configured in `lua/core/keymaps.lua`:
 - `<leader>f` → Format buffer
 - `<leader>e` → Check error/hint details
 
-### ✨ Autocompletion
+###  Autocompletion
 - `<C-Space>` → Trigger completion menu
 - `<CR>` → Confirm selection
 - `<Tab>` / `<S-Tab>` → Navigate completion or snippets
 
 ---
 
-## 📜 Plugins
+##  Plugins
 
 Defined in `lua/plugins/init.lua`:
 
@@ -106,7 +107,7 @@ Defined in `lua/plugins/init.lua`:
 
 ---
 
-## 🛠️ LSP Setup
+##  LSP Setup
 
 - Managed by **mason.nvim**  
 - Pre-configured servers:
@@ -123,7 +124,7 @@ Extra servers can be installed easily:
 
 ---
 
-## 🎨 UI Preview
+##  UI Preview
 
 - **Catppuccin Mocha** theme  
 - Transparent background enabled  
@@ -132,7 +133,7 @@ Extra servers can be installed easily:
 
 ---
 
-## 🧩 Extending
+##  Extending
 
 To add more plugins, edit `lua/plugins/init.lua`:
 
@@ -148,11 +149,11 @@ To tweak options:
 
 ---
 
-## 📸 Screenshot
+##  Screenshot
 ![Neovim Setup Screenshot](assets/ss.jpg)
 
 ---
 
-## 📝 License
+##  License
 
 MIT – free to use & modify.
