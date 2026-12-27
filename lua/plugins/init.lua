@@ -34,8 +34,20 @@ require("lazy").setup({
 
   -- Misc
   { "m4xshen/autoclose.nvim" },
-  { "numToStr/Comment.nvim" },
+  {
+    'numToStr/Comment.nvim',
+    opts = {
+    }
+  },
+
+  -- ESP32
+  {
+    "Aietes/esp32.nvim"
+  },
+
+
   { "goolord/alpha-nvim", dependencies = { "nvim-tree/nvim-web-devicons" } },
+
 
   -- LSP & Autocompletion
   { "neovim/nvim-lspconfig" },
