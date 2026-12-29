@@ -75,9 +75,9 @@ vim.lsp.config("lua_ls", {
   },
 })
 
--- clangd for esp-idf(esp32)
-local esp32 = require("esp32")
-vim.lsp.config("clangd",
-  esp32.lsp_config())
-vim.lsp.enable("clangd")
+-- -- clangd for esp-idf(esp32)
+-- local esp32 = require("esp32")
+-- vim.lsp.config("clangd",
+--   esp32.lsp_config())
+-- vim.lsp.enable("clangd")
 
